@@ -12,5 +12,10 @@ void main() {
         if (true) {
             IO.println("Hello desde develop");
         }
+        int j = 0;
+        while (true) {
+            System.out.println("j = " + j);
+            j++;
+        }
     }
 }
